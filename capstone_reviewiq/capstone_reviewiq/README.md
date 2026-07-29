@@ -1,6 +1,7 @@
 # ReviewIQ — Product Reviews Categorization & Sentiment Analysis
 My project is on: Product Reviews Categorization and Sentiment Analysis
 A single Streamlit app that implements all 5 capstone modules(given below) with a pastel, glass-morphic, 3D-accented UI.
+<br>(Tip: While running in streamlit make sure you have light theme mode on in streamlit,as "the colour of the text" is set according to light device theme)<br>
 
 ## Modules
 1. **Dynamic Category Taxonomy & Multi-Label Classification** — TF-IDF + One-vs-Rest Logistic Regression, weak-labelled via a keyword taxonomy (8 categories, easily extendable).
