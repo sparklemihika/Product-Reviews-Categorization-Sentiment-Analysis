@@ -19,7 +19,16 @@ st.set_page_config(
     initial_sidebar_state="expanded",
 )
 
-with open("assets/style.css") as f:
+import os
+
+# 1. Get the directory that app.py is currently in
+current_dir = os.path.dirname(os.path.abspath(__file__))
+
+# 2. Join it with the path to your CSS file
+css_path = os.path.join(current_dir, "assets", "style.css")
+
+# 3. Open it using the absolute path
+with open(css_path) as f:
     st.markdown(f"<style>{f.read()}</style>", unsafe_allow_html=True)
 
 CATEGORY_CHIP_CLASS = {
